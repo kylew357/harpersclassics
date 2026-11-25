@@ -1,4 +1,5 @@
-Status: Just In
+Status: Bring a Trailer
+Bring a Trailer URL: https://bringatrailer.com/listing/1966-chevrolet-corvette-coupe-146/
 Year: 1966
 Mileage: 34,232
 Color: Black
